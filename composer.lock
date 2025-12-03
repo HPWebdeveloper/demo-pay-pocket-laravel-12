@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "27e840ce186cc5cfad3904882fc8b7b9",
+    "content-hash": "95cb8eb19156474c0bc7015da336c557",
     "packages": [
         {
             "name": "bacon/bacon-qr-code",
@@ -1162,8 +1162,14 @@
             "version": "dev-main",
             "source": {
                 "type": "git",
-                "url": "../laravel-pay-pocket",
-                "reference": "f34ef22145280f5fadeded8e2e3ccc2278356f12"
+                "url": "https://github.com/HPWebdeveloper/laravel-pay-pocket.git",
+                "reference": "62f2c569cb79c582ac05d2d29054ea1dd56018d6"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/HPWebdeveloper/laravel-pay-pocket/zipball/62f2c569cb79c582ac05d2d29054ea1dd56018d6",
+                "reference": "62f2c569cb79c582ac05d2d29054ea1dd56018d6",
+                "shasum": ""
             },
             "require": {
                 "illuminate/contracts": "^10.0 || ^11.0 || ^12.0",
@@ -1173,27 +1179,27 @@
             "require-dev": {
                 "imanghafoori/php-imports-analyzer": "1.0.*",
                 "laravel/pint": "^1.0",
-                "nunomaduro/collision": "^7.8",
+                "nunomaduro/collision": "^7.8 || ^8.0",
                 "nunomaduro/larastan": "^2.0.1",
-                "orchestra/testbench": "^8.8",
-                "pestphp/pest": "^2.20",
-                "pestphp/pest-plugin-arch": "^2.0",
-                "pestphp/pest-plugin-laravel": "^2.0",
+                "orchestra/testbench": "^8.8 || ^9.0",
+                "pestphp/pest": "^2.20 || ^3.7",
+                "pestphp/pest-plugin-arch": "^2.0 || ^3.0",
+                "pestphp/pest-plugin-laravel": "^2.0 || ^3.0",
                 "phpstan/extension-installer": "^1.1",
-                "phpstan/phpstan-deprecation-rules": "^1.0",
-                "phpstan/phpstan-phpunit": "^1.0",
+                "phpstan/phpstan-deprecation-rules": "^1.0 || ^2.0",
+                "phpstan/phpstan-phpunit": "^1.0 || ^2.0",
                 "spatie/laravel-ray": "^1.26"
             },
             "default-branch": true,
             "type": "library",
             "extra": {
                 "laravel": {
-                    "providers": [
-                        "HPWebdeveloper\\LaravelPayPocket\\LaravelPayPocketServiceProvider"
-                    ],
                     "aliases": {
                         "LaravelPayPocket": "HPWebdeveloper\\LaravelPayPocket\\Facades\\LaravelPayPocket"
-                    }
+                    },
+                    "providers": [
+                        "HPWebdeveloper\\LaravelPayPocket\\LaravelPayPocketServiceProvider"
+                    ]
                 }
             },
             "autoload": {
@@ -1203,45 +1209,7 @@
                     "HPWebdeveloper\\LaravelPayPocket\\Tests\\Database\\Factories\\": "tests/database/factories"
                 }
             },
-            "autoload-dev": {
-                "psr-4": {
-                    "HPWebdeveloper\\LaravelPayPocket\\Tests\\": "tests/",
-                    "App\\Enums\\": "Enums/",
-                    "Workbench\\App\\": "workbench/app/"
-                }
-            },
-            "scripts": {
-                "post-autoload-dump": [
-                    "@composer run prepare"
-                ],
-                "clear": [
-                    "@php vendor/bin/testbench package:purge-laravel-pay-pocket --ansi"
-                ],
-                "prepare": [
-                    "@php vendor/bin/testbench package:discover --ansi"
-                ],
-                "build": [
-                    "@composer run prepare",
-                    "@php vendor/bin/testbench workbench:build --ansi"
-                ],
-                "start": [
-                    "Composer\\Config::disableProcessTimeout",
-                    "@composer run build",
-                    "@php vendor/bin/testbench serve"
-                ],
-                "analyse": [
-                    "vendor/bin/phpstan analyse"
-                ],
-                "test": [
-                    "vendor/bin/pest"
-                ],
-                "test-coverage": [
-                    "vendor/bin/pest --coverage"
-                ],
-                "format": [
-                    "vendor/bin/pint"
-                ]
-            },
+            "notification-url": "https://packagist.org/downloads/",
             "license": [
                 "MIT"
             ],
@@ -1259,7 +1227,11 @@
                 "laravel",
                 "laravel-pay-pocket"
             ],
-            "time": "2025-12-03T18:16:22+00:00"
+            "support": {
+                "issues": "https://github.com/HPWebdeveloper/laravel-pay-pocket/issues",
+                "source": "https://github.com/HPWebdeveloper/laravel-pay-pocket/tree/main"
+            },
+            "time": "2025-12-03T19:28:59+00:00"
         },
         {
             "name": "inertiajs/inertia-laravel",
